@@ -1,0 +1,9 @@
+{
+  "block.codomod.ruby_ore": "Кода-руда",
+  "item.codomod.raw_ruby": "Необработанный Кода",
+  "item.codomod.ruby_sword": "Меч Кода",
+  "item.codomod.ruby_pickaxe": "Кирка Кода",
+  "item.codomod.ruby_apple": "Яблоко Кода",
+  "entity.codomod.codo_zombie": "Зомби Кода",
+  "item.codomod.codo_zombie_spawn_egg": "Яйцо призыва зомби Кода"
+}
